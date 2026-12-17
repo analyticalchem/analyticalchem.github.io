@@ -6,7 +6,7 @@
 const emailName = "help";                      // the part before the @
 const emailSite = "instrumentalteaching.com";  // the part after it
 
-// Each page has <strong id="email" data-app="Recipes">. The app's name goes in the subject, since
+// Each page has <strong id="email" data-app="Prepare It">. The app's name goes in the subject, since
 // every app's email comes to the same address.
 const spot = document.getElementById("email");
 const address = emailName + "@" + emailSite;
