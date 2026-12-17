@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipes: Support</title>
+  <meta name="description" content="Get help with the Recipes app.">
+  <!--
+    The support page for the Recipes app, for https://instrumentalteaching.com/support/recipes. It loads
+    only ../email.js, which has the email address for every app's support page: change it there.
+    Leave visit counters off this page: the privacy policy says there are none.
+  -->
+  <style>
+    :root { color-scheme: light dark; --text: #1d1d1f; --quiet: #5f5f64; --page: #fff; --link: #a8400f; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #f2f2f4; --quiet: #a9a9b0; --page: #151516; --link: #ff9d6b; }
+    }
+    body { margin: 0; background: var(--page); color: var(--text); font: 1.0625rem/1.6 system-ui, -apple-system, sans-serif; }
+    main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+    h2 { font-size: 1.125rem; margin: 1.75rem 0 .25rem; }
+    p { margin: .5rem 0; }
+    .quiet { color: var(--quiet); }
+    a { color: var(--link); overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Support for Recipes</h1>
+  <p>Have a question, a problem or an idea? Email me, and please say which iPhone or iPad you have.</p>
+  <p><strong id="email" data-app="Recipes">Turn on JavaScript to see the address.</strong></p>
+
+  <h2>From the app</h2>
+  <p>Open the menu at the top of your recipes, then choose <strong>About</strong> and <strong>Contact</strong>. It starts an email with the app’s version filled in.</p>
+
+  <h2>Purchases on another device</h2>
+  <p>In the same menu, open <strong>Store</strong> and tap <strong>Restore Purchases</strong>. Use the Apple Account that bought them. Apple handles refunds, at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+  <h2>A recipe you deleted</h2>
+  <p>Deleted recipes stay in <strong>Trash</strong>, in the same menu, for 30 days. Tap one to restore it.</p>
+
+  <h2>Privacy</h2>
+  <p><a href="../../privacy/recipes/">Privacy policy</a></p>
+</main>
+<script src="../email.js"></script>
+</body>
+</html>
